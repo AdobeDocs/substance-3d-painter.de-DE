@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-painter/release-notes/know-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-painter/release-notes/know-issues.html"
 breadcrumb-title: ""
 description: Informieren Sie sich über bekannte Probleme bei Substance 3D Painter , um über die aktuellen Einschränkungen und Problemumgehungen in der neuesten Version auf dem Laufenden zu bleiben.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Bekannte Probleme
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 08fc43babcb6f7a9be61508748c4068b6bd0c8b6
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -24,19 +24,27 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * `[Baking]` Die Interpretation des Namensuffixes stimmt nicht überein.
 * `[Baking]` UV-Nähte werden nach dem erneuten Importieren von Mes nicht angezeigt
 * `[Baking]` Raster-ähnliche Artefakte mit einigen Einstellungen
+* `[Baking]` Käfig-Geometrielöcher beim Malen auf einer UV-Insel
+* Käfig &quot;`[Baking]`&quot; verschwindet beim Wechsel vom Malen-Käfig- zum Automatikmodus
+
+* `[Engine]` Fehler bei der Verwendung von Intelligenten Materialien, wenn der Textursatz keine Kachel 1001 hat
+* `[Engine]` Malen mit dem Klon-Werkzeug in normalen Kanalverschiebungsfarben falsch
+* `[Engine]`-Geometriemaske zeigt Artefakte an UV-Rändern mit instanzierten Ebenen.
+* `[Engine]` GPU-Gerät verloren, wenn bestimmte Ebenenstapel neu berechnet werden
+* `[Engine]` Farbprobleme mit Benutzerkanälen, die in benutzerdefinierten Filtern mit Ankerpunkt verwendet werden
 
 * `[Substance]` Mehrere Rechtschreibfehler in Ressourcen
 * `[Substance]` Bedingung für leere Leerraumunterbrechungen für Sichtbarkeit
 * Das Laden von `[Substance]`-Vorgaben für einige Materialien dauert zu lange
 * `[Substance]` Ressource mit gemischten Verwendungen kann nicht importiert werden.
 
-* `[Engine]` Fehler bei der Verwendung von Intelligenten Materialien, wenn der Textursatz keine Kachel 1001 hat
-* `[Engine]` Malen mit dem Klon-Werkzeug in normalen Kanalverschiebungsfarben falsch
-* `[Engine]`-Geometriemaske zeigt Artefakte an UV-Rändern mit instanzierten Ebenen.
-
 * `[Color Management]` Inkompatible Bindungen mit Generator werden nicht in der Maske verwendet
 * `[Color Management]` Filterausgabe wird nicht ordnungsgemäß berücksichtigt.
 * `[Color Management]` HDR. Farbraumkonvertierungen mit ACE unter Linux erzeugen eingeklemmte Farben
+
+* `[Mac]` `[OpenPBR]` Texturen-Artefakte im Viewport mit bestimmten Werten für den Radius des Untergrunds
+* `[Mac]` `[Baking]` Leistungsproblem beim Baking im Viewport mit dem Käfig-Malen
+* `[Mac]` Mipmap-Vorurteile aus Textur-Filterungen in den Anzeigeeinstellungen haben keine Auswirkungen.
 
 * `[Shelf]` Ressourcen erhalten die falsche Verwendung, wenn sie in einen Ordner mit einem bestimmten Namen platziert werden
 * `[Shelf]` `[Substance]` Benutzerdaten werden für die Generierung von Regal-Miniaturansichten nicht berücksichtigt
@@ -47,6 +55,9 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * `[Scripting]` `[Javascript]` Tippfehler &quot;deaktiviert&quot; beim Angeben des Dithering-Parameters in Exportfunktionen
 * `[Scripting]` `[Python]` Verschiedene Tippfehler im Modul substance_painter.project
 
+* `[Export]` GLTF-Exporte in der falschen Größe
+* `[Export]` Sbsar aus einem Projekt mit OpenPBR-End-up mit ASM-Verwendung exportiert
+
 * `[Path]` Height-Überblendung vieler Pfade kann Artefakte verursachen
 * `[Path]` Problem mit der Sichtbarkeit der blauen Quadrate
 
@@ -56,8 +67,8 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * `[Viewport]` Cursor-Verzögerung am unteren Rand des Viewports im Baking-Modus
 * `[Viewport]` Das Ziehen der Polygonfüllauswahl von einem Fenster in ein anderes kann zu Verzögerungen beim Viewport führen
 
-* `[Cage Painting]` Käfig-Geometrielöcher beim Malen auf einer UV-Insel
-* Leistungsproblem `[Cage Painting]` im Viewport &quot;Baking&quot; auf Mac
+* `[Python]` Einige veraltete Funktionen lösen eine Warnung aus, sagen aber nicht, wer sie sind
+* `[Python]` `[Documentation]` Falsche Kanalnamen in der OpenPBR11-Klasse
 
 * `[gltf]` Dateien, die über Babylon Exporter exportiert wurden, können nicht geöffnet werden
 * `[Displacement]` Störung beim Malen
@@ -79,7 +90,6 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * `[UV Tile sequence]` Positionszuordnungen werden nicht korrekt importiert
 * Die `[UVTiles]`-Height-Kombinationsmaske wird nicht mit der UV-Kachel aktualisiert.
 * `[Import]` Die OBJ-Datei mit &quot;nan&quot;-Werten kann nicht importiert werden.
-* `[Export]` GLTF-Exporte in der falschen Größe
 * Der Name &quot;`[Texture Set]`&quot; kann leer sein.
 * `[Layer stack]` In Maske kopieren wechselt zu Materialmodi
 * `[UI]` Tippfehler in den Einstellungen der Pinselerstellung
@@ -101,11 +111,10 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * `[FBX]` Größenprobleme
 * `[Texture set list]` UV-Kacheln können gleichzeitig mit einem Textursatz ausgewählt werden.
 * `[Paint Properties]` Durch Rechtsklick im Fenster mit den Malen-Eigenschaften wird das Popup-Menü für die Vorgabe nicht geöffnet
-* `[MACOS]` `[Subsurface Scattering]` Speicher-Rauschen mit einigen SS-Radius-Skalierungswerten
-* `[Mac]` Mipmap-Vorurteile aus Textur-Filterungen in den Anzeigeeinstellungen haben keine Auswirkungen.
 * Das Popup &quot;Speichern&quot; (`[Project]`) wird beim Schließen angezeigt, auch wenn das Projekt nicht geändert wurde.
 * `[Library]` Painter kann beim Generieren von Miniaturansichten von Umgebungs-Map hängen bleiben
 * `[Windows]` `[Nvidia]` Die Generierung von Pinsel- und Material-Vorschauen kann zu einem TDR führen.
+* `[Mesh import]` Falsche Bitangenten werden nicht identifiziert.
 * Nicht quadratische Ressourcen werden gedehnt, wenn sie in den Steckplätzen des Pinselkanals verwendet werden
 * Substanz konnte nicht decodiert werden
 * Nicht perfekt überlagerte UVs können Artefakte erzeugen
@@ -124,7 +133,7 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * Pinselparameter, die von der kontextabhängigen Symbolleiste geändert werden, werden im Verlauf nicht angezeigt
 * Exportvorgaben können nicht umbenannt oder gelöscht werden, wenn Sie sie in dieser Sitzung bereits gelöscht und neu erstellt haben
 * Kanalzuordnung funktioniert in einigen Fällen nicht für die Vorschau des Projektion-Tools
-* Mesh-Zuordnungsfehler ignoriert andere hohe Polygone nicht, wenn &quot;Nur nach Name abgleichen&quot; und &quot;Nur ausgewählter Textursatz&quot; aktiviert sind
+* Wenn die Auflösung des Textursatzes bei umfangreichen Projekten von 2.000 auf 4.000 erhöht wird, gehen die Kanalinformationen verloren.
 
 ## Stabilität
 
@@ -135,4 +144,5 @@ Auf dieser Seite werden alle aktiven bekannten Probleme in Version 12.2.0 von Su
 * `[Crash]` Absturz beim Erstellen sehr langer Texte im Menüband.
 * `[Crash]` Rückkehr zum Malmodus nach Geräteverlust im Baking
 * `[Crash]` Beenden Sie Painter nach dem Abbrechen des Kartenexports
-* `[Crash]` Mesh mit einigen Sonderzeichen im Namen der Kamera wird exportiert
+* `[Crash]` Das Exportieren von Mesh mit einigen Sonderzeichen im Namen der Kamera kann zu einem Absturz führen
+* `[Crash]` Mesh nach dem Kopieren des Inhalts erneut importieren

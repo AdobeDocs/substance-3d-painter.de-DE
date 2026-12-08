@@ -2,9 +2,9 @@
 title: Version 12.2
 description: Versionshinweise zu Version 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -94,7 +94,7 @@ Das Werkzeug **Polygonfüllung** wurde mit einer neuen Schnittstelle und neuen A
 
 >[!NOTE]
 >
-> Weitere Informationen zum Werkzeug **Polygonfüllung** finden Sie auf der [Seite der dedizierten Dokumentation](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill).
+> Weitere Informationen zum Werkzeug **Polygonfüllung** finden Sie auf der [Seite der dedizierten Dokumentation](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill).
 
 ### Malen mit neuem Käfig im Baking-Modus
 
@@ -158,7 +158,7 @@ Der neue **Käfig-Malmodus** ist ein Käfig-Offset pro Pixel, der über den glob
 
 >[!NOTE]
 >
-> Weitere Informationen zum Baking finden Sie auf der [dedizierten Dokumentationsseite &#x200B;](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/baking/baking).
+> Weitere Informationen zum Baking finden Sie auf der [dedizierten Dokumentationsseite ](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/baking).
 
 ### Hervorhebung von neuem Textursatz im Viewport
 
@@ -228,9 +228,38 @@ In dieser Version wurden zusätzliche Funktionen und Verbesserungen hinzugefügt
 
   Für das Substance von Materialien und Filtern ist eine neue `mesh_uv_neighbor`-Engine-Map-Eingabe verfügbar. Es funktioniert wie eine UV Advektion-Textur, um die andere Seite einer UV-Insel-Naht zu finden. Die Rot- und Grün-Kanäle speichern den UV-Vorschub, der verwendet wird, um die benachbarten Pixel über eine UV-Naht zu erreichen.
 
-  Weitere Informationen zu diesen Engine-Texturen finden Sie auf der [dedizierten Dokumentationsseite &#x200B;](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
+  Weitere Informationen zu diesen Engine-Texturen finden Sie auf der [dedizierten Dokumentationsseite ](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
 
 ## Versionshinweise
+
+### 12.2.1
+
+Freigabedatum: **2026/12/08**
+
+Zusammenfassung: **Nebenversion**
+
+**Hinzugefügt:**
+
+* &amp;blbrack;Baking&amp;rbrack; Visualisierung der Fehlersuche &quot;Highpoly Matching&quot; verwendet &quot;Match by Name&quot;
+
+**Fest:**
+
+* &amp;lbrack;Absturz&amp;rbrack; Das Exportieren von Mesh mit einigen Sonderzeichen im Namen der Kamera kann zu einem Absturz führen
+* &amp;lbrack;Absturz&amp;rbrack;&amp;lbrack;Gespeicherte Suche&amp;rbrack; Bibliotheksliste wird erweitert, während eine gespeicherte Abfrage ausgewählt ist
+* &amp;lbrack;Absturz&amp;rbrack; Löschen von Ebenen mit bestimmten Ebenenstapeln
+* &amp;blbrack;Baking&amp;rbrack; Käfig-Geometrielöcher beim Malen auf einer UV-Insel
+* &amp;blbrack;Baking&amp;rbrack; Käfig verschwindet beim Wechsel vom Malen-Käfig- zum Automatikmodus
+* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;Baking&amp;rbrack; Leistungsproblem im Viewport &quot;Baking-Modus&quot; beim Malen mit dem Käfig
+* &amp;lbrack;Projekt&amp;rbrack; Popup &quot;Speichern&quot; wird beim Schließen angezeigt, auch wenn das Projekt nicht geändert wurde
+* &amp;lbrack;Viewport&amp;rbrack; Cursor-Verzögerung am unteren Rand des Viewports &quot;Baking-Modus&quot;
+* &amp;lbrack;Engine&amp;rbrack; GPU-Gerät bei Neuberechnung bestimmter Ebenenstapel verloren
+* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;OpenPBR&amp;rbrack; Textur-Artefakte im Viewport mit bestimmten Skalenwerten für den Radius des Untergrunds
+* &amp;lbrack;Library&amp;rbrack; Painter kann beim Generieren von Miniaturansichten von Umgebungs-Map hängen bleiben
+* &amp;lbrack;Windows&amp;rbrack;&amp;lbrack;Nvidia&amp;rbrack; Die Generierung von Pinsel- und Material-Vorschauen kann zu einem TDR führen.
+* &amp;lbrack;Export&amp;rbrack; &amp;lbrack;USD&amp;rbrack; Einstellung &quot;Dünne Wand&quot; ist beim Exportieren von OpenPBR-Projekten/Einstellungen immer deaktiviert
+* &amp;lbrack;Export&amp;rbrack; SBSAR, das aus einem Projekt mit OpenPBR-Endverwendung mit ASM exportiert wurde
+* &amp;lbrack;Python&amp;rbrack; Probleme beim Iterieren der Liste von Kanälen nach Änderungen der OpenPBR
+* &amp;lbrack;Python&amp;rbrack; Einige veraltete Funktionen geben eine Warnung aus, sagen aber nicht, wer sie sind
 
 ### 12.2.0
 
@@ -241,45 +270,45 @@ Zusammenfassung: **Dieses Update ist eine Hauptversion, es fügt eine neue Funkt
 **Hinzugefügt:**
 
 * Baking, Käfig malen
-* &lbrack;Käfig malen&rbrack; Einfache Käfig-Malen-Benutzeroberfläche erstellen
-* &lbrack;Käfig malen&rbrack; Neue Optionen zur Visualisierung von Käfig
-* &lbrack;Käfig malen&rbrack; Bearbeitbares Auswahl-/Füllwerkzeug
-* &lbrack;Käfig malen&rbrack; Überblendung-Modus in Symbolleiste anzeigen
-* &lbrack;Käfig malen&rbrack; HDR. Regler Änderungen an der Benutzeroberfläche
-* &lbrack;Käfig malen&rbrack; Visualisierungs-Shader
-* &lbrack;Käfig malen&rbrack; Optionen zum Zurücksetzen des Stapels
+* &amp;lbrack;Käfig malen&amp;rbrack; Einfache Käfig-Malen-Benutzeroberfläche erstellen
+* &amp;lbrack;Käfig malen&amp;rbrack; Neue Optionen zur Visualisierung von Käfig
+* &amp;lbrack;Käfig malen&amp;rbrack; Bearbeitbares Auswahl-/Füllwerkzeug
+* &amp;lbrack;Käfig malen&amp;rbrack; Überblendung-Modus in Symbolleiste anzeigen
+* &amp;lbrack;Käfig malen&amp;rbrack; HDR. Regler Änderungen an der Benutzeroberfläche
+* &amp;lbrack;Käfig malen&amp;rbrack; Visualisierungs-Shader
+* &amp;lbrack;Käfig malen&amp;rbrack; Optionen zum Zurücksetzen des Stapels
 * Verbesserungen am Werkzeug &quot;Polygonfüllung&quot;
-* &blbrack;Polygon Fill&rbrack; Polygon-Ausbesserung hinzufügen
-* &blbrack;Polygon Fill&rbrack; Polygonschleife hinzufügen
-* &blbrack;Polygon Fill&rbrack; Symmetrie-Unterstützung mit Loop/Patch
-* &blbrack;Polygon Fill&rbrack; Symmetrie Edge Preview
-* &blbrack;Polygon Fill&rbrack; Dreiecke mit Endlosschleifen und Partialschleifen entfernen
-* &blbrack;Polygon Fill&rbrack; Drahtgitter nur für aktiven Textursatz sichtbar
-* &Klammer;Polygonfüllung&Klammer; Rote Kantenmarkierung bei nicht klickbaren Dreiecken
-* &Klammer;Polygonfüllung&Klammer; Deaktivieren Sie nicht die Füllmodusoptionen
-* &blbrack;Polygon Fill&rbrack; Festlegen aller Kanaleigenschaften mit der Polygonfüllung zulassen
-* &blbrack;Polygon Fill&rbrack; Vorherigen Strich fortsetzen funktioniert mit Polygonfüllung
-* &Klammer;Polygonfüllung&Klammer; Unzulässige Cursorposition auf nicht aktiven Textursätzen anzeigen
-* &blbrack;Polygon Fill&rbrack; ALT-Sofortvorschau
-* &blbrack;Polygon Fill&rbrack; Tastaturbefehl für temporären Wechsel zu Polyloop (UMSCHALT+A)
-* &lbrack;Viewport&rbrack; Markierung für Textursatz-/UV-Kacheln-Auswahl anzeigen
-* &lbrack;Viewport&rbrack; Unterstützung für &quot;Order Independent Transparency&quot; im Echtzeit-Viewport hinzufügen
-* &lbrack;Anzeigeeinstellungen&rbrack; Anzeigeeinstellungen in neuen Gruppen neu organisieren
-* &lbrack;Werkzeug&rbrack; Hinzufügen von Unterstützung für das additive Mischen mit Pinselstrichen
-* &lbrack;Werkzeug&rbrack; Unterstützung für additive Überblendung mit der Polygonfüllung hinzufügen
-* &lbrack;USD&rbrack; Exportierte USD mit Deckkraftmap werden in Arnold transparent dargestellt
-* &lbrack;Nvidia&rbrack; Fügen Sie eine Warnung zu den neuesten Nvidia-Treibern hinzu (616.56 bis 617.14)
+* &amp;blbrack;Polygon Fill&amp;rbrack; Polygon-Ausbesserung hinzufügen
+* &amp;blbrack;Polygon Fill&amp;rbrack; Polygonschleife hinzufügen
+* &amp;blbrack;Polygon Fill&amp;rbrack; Symmetrie-Unterstützung mit Loop/Patch
+* &amp;blbrack;Polygon Fill&amp;rbrack; Symmetrie Edge Preview
+* &amp;blbrack;Polygon Fill&amp;rbrack; Dreiecke mit Endlosschleifen und Partialschleifen entfernen
+* &amp;blbrack;Polygon Fill&amp;rbrack; Drahtgitter nur für aktiven Textursatz sichtbar
+* &amp;Klammer;Polygonfüllung&amp;Klammer; Rote Kantenmarkierung bei nicht klickbaren Dreiecken
+* &amp;Klammer;Polygonfüllung&amp;Klammer; Deaktivieren Sie nicht die Füllmodusoptionen
+* &amp;blbrack;Polygon Fill&amp;rbrack; Festlegen aller Kanaleigenschaften mit der Polygonfüllung zulassen
+* &amp;blbrack;Polygon Fill&amp;rbrack; Vorherigen Strich fortsetzen funktioniert mit Polygonfüllung
+* &amp;Klammer;Polygonfüllung&amp;Klammer; Unzulässige Cursorposition auf nicht aktiven Textursätzen anzeigen
+* &amp;blbrack;Polygon Fill&amp;rbrack; ALT-Sofortvorschau
+* &amp;blbrack;Polygon Fill&amp;rbrack; Tastaturbefehl für temporären Wechsel zu Polyloop (UMSCHALT+A)
+* &amp;lbrack;Viewport&amp;rbrack; Markierung für Textursatz-/UV-Kacheln-Auswahl anzeigen
+* &amp;lbrack;Viewport&amp;rbrack; Unterstützung für &quot;Order Independent Transparency&quot; im Echtzeit-Viewport hinzufügen
+* &amp;lbrack;Anzeigeeinstellungen&amp;rbrack; Anzeigeeinstellungen in neuen Gruppen neu organisieren
+* &amp;lbrack;Werkzeug&amp;rbrack; Hinzufügen von Unterstützung für das additive Mischen mit Pinselstrichen
+* &amp;lbrack;Werkzeug&amp;rbrack; Unterstützung für additive Überblendung mit der Polygonfüllung hinzufügen
+* &amp;lbrack;USD&amp;rbrack; Exportierte USD mit Deckkraftmap werden in Arnold transparent dargestellt
+* &amp;lbrack;Nvidia&amp;rbrack; Fügen Sie eine Warnung zu den neuesten Nvidia-Treibern hinzu (616.56 bis 617.14)
 * Neue Eingabe für &quot;Mesh_UV_Neighbor&quot;-Engine hinzufügen
 * Baker auf Version 3.23.0 aktualisieren
 * Substance Engine auf Version 9.6.1 aktualisieren
 
 **Fest:**
 
-* &blbrack;Baking&rbrack; Ambient occlusion &quot;Rückseitige ignorierung nach Mesh&quot; funktioniert nicht
-* &blbrack;Baking&rbrack; &lbrack;AMD&rbrack; Gerät beim Baking führ mit hochpolaren Meshs verloren
-* &lbrack;Performances&rbrack; Painter VRAM Verwendung
-* &lbrack;Viewport&rbrack; Fehlende Texturen beim Öffnen von Projekten auf HDPI-Bildschirmen
-* &lbrack;Werkzeug&rbrack; Füllmethode ist ausgegraut, wenn in eine Maske gemalt wird
+* &amp;blbrack;Baking&amp;rbrack; Ambient occlusion &quot;Rückseitige ignorierung nach Mesh&quot; funktioniert nicht
+* &amp;blbrack;Baking&amp;rbrack; &amp;lbrack;AMD&amp;rbrack; Gerät beim Baking führ mit hochpolaren Meshs verloren
+* &amp;lbrack;Performances&amp;rbrack; Painter VRAM Verwendung
+* &amp;lbrack;Viewport&amp;rbrack; Fehlende Texturen beim Öffnen von Projekten auf HDPI-Bildschirmen
+* &amp;lbrack;Werkzeug&amp;rbrack; Füllmethode ist ausgegraut, wenn in eine Maske gemalt wird
 * Temporäre Ordner werden nach dem Export im Netzwerk nicht gelöscht
-* &lbrack;USD&rbrack; Die exportierte USD wird entlang der UV-Begrenzungslinien geteilt
-* &lbrack;USD&rbrack; Einfrieren beim Laden von falsch geformtem USDz
+* &amp;lbrack;USD&amp;rbrack; Die exportierte USD wird entlang der UV-Begrenzungslinien geteilt
+* &amp;lbrack;USD&amp;rbrack; Einfrieren beim Laden von falsch geformtem USDz
