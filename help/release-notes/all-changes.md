@@ -4,9 +4,9 @@ description: Prüfe alle Änderungen und Updates in den verschiedenen Substance 
 title: Alle Änderungen
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 479eb327180dd223bbff362e3f200995565cbcfa
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '40713'
+source-wordcount: '40961'
 ht-degree: 0%
 ---
 
@@ -19,6 +19,35 @@ Diese Seite enthält Versionshinweise für alle früheren Versionen von Substanc
 > Informationen zum Anzeigen bekannter Probleme, die sich auf Painter auswirken können, finden Sie auf der [Seite zur dedizierten Dokumentation](known-issues.md).
 
 ## Version 12
+
+### 12.2.1
+
+Freigabedatum: **2026/12/08**
+
+Zusammenfassung: **Nebenversion**
+
+**Hinzugefügt:**
+
+* &blbrack;Baking&rbrack; Visualisierung der Fehlersuche &quot;Highpoly Matching&quot; verwendet &quot;Match by Name&quot;
+
+**Fest:**
+
+* &lbrack;Absturz&rbrack; Das Exportieren von Mesh mit einigen Sonderzeichen im Namen der Kamera kann zu einem Absturz führen
+* &lbrack;Absturz&rbrack;&lbrack;Gespeicherte Suche&rbrack; Bibliotheksliste wird erweitert, während eine gespeicherte Abfrage ausgewählt ist
+* &lbrack;Absturz&rbrack; Löschen von Ebenen mit bestimmten Ebenenstapeln
+* &blbrack;Baking&rbrack; Käfig-Geometrielöcher beim Malen auf einer UV-Insel
+* &blbrack;Baking&rbrack; Käfig verschwindet beim Wechsel vom Malen-Käfig- zum Automatikmodus
+* &lbrack;Mac&rbrack;&lbrack;Baking&rbrack; Leistungsproblem im Viewport &quot;Baking-Modus&quot; beim Malen mit dem Käfig
+* &lbrack;Projekt&rbrack; Popup &quot;Speichern&quot; wird beim Schließen angezeigt, auch wenn das Projekt nicht geändert wurde
+* &lbrack;Viewport&rbrack; Cursor-Verzögerung am unteren Rand des Viewports &quot;Baking-Modus&quot;
+* &lbrack;Engine&rbrack; GPU-Gerät bei Neuberechnung bestimmter Ebenenstapel verloren
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&rbrack; Textur-Artefakte im Viewport mit bestimmten Skalenwerten für den Radius des Untergrunds
+* &lbrack;Library&rbrack; Painter kann beim Generieren von Miniaturansichten von Umgebungs-Map hängen bleiben
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack; Die Generierung von Pinsel- und Material-Vorschauen kann zu einem TDR führen.
+* &lbrack;Export&rbrack; &lbrack;USD&rbrack; Einstellung &quot;Dünne Wand&quot; ist beim Exportieren von OpenPBR-Projekten/Einstellungen immer deaktiviert
+* &lbrack;Export&rbrack; SBSAR, das aus einem Projekt mit OpenPBR-Endverwendung mit ASM exportiert wurde
+* &lbrack;Python&rbrack; Probleme beim Iterieren der Liste von Kanälen nach Änderungen der OpenPBR
+* &lbrack;Python&rbrack; Einige veraltete Funktionen geben eine Warnung aus, sagen aber nicht, wer sie sind
 
 ### 12.2.0
 
