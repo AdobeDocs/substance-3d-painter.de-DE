@@ -2,9 +2,9 @@
 title: Version 12.2
 description: Versionshinweise zu Version 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
+source-git-commit: e99584a9408ca079027ca196c7be434d3e73fc76
 workflow-type: tm+mt
-source-wordcount: '2316'
+source-wordcount: '2330'
 ht-degree: 0%
 ---
 
@@ -112,9 +112,7 @@ Der neue **Käfig-Malmodus** ist ein Käfig-Offset pro Pixel, der über den glob
 
   Ein Parameter **Stärke** in der oberen Symbolleiste legt den Versatzwert fest, der durch die Kontur angewendet wird. Die üblichen Steuerelemente **Größe**, **Fluss**, **Konturdeckkraft** und **Abstand** sind ebenfalls verfügbar. Außerdem ist eine Schaltfläche **Wert umkehren** verfügbar. Symmetrie wird ebenfalls unterstützt.
 
-  ![](../assets/v12-2/v12_cage_toolbar.png)
-
-  ![](../assets/v12-2/v12_cage_painting_demo.gif)
+  ![](../assets/v12-2/v12_cage_toolbar.png)![](../assets/v12-2/v12_cage_painting_demo.gif)
 
 * **Mit der Polygon-Füllung ganze Mesh-Teile auswählen und füllen**
 
@@ -241,6 +239,7 @@ Zusammenfassung: **Nebenversion**
 **Hinzugefügt:**
 
 * &blbrack;Baking&rbrack; Visualisierung der Fehlersuche &quot;Highpoly Matching&quot; verwendet &quot;Match by Name&quot;
+* &lbrack;Performance&rbrack; Defragmentieren des GPU-Speichers, wenn Painter inaktiv oder nicht aktiv ist
 
 **Fest:**
 
